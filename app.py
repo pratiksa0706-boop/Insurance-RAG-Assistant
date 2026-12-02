@@ -1,7 +1,7 @@
 import os, tempfile
 import streamlit as st
 from dotenv import load_dotenv
-from src.rag_pipeline import extract_pdf_pages, build_index, answer_question
+from rag_pipeline import extract_pdf_pages, build_index, answer_question
 
 load_dotenv()
 st.set_page_config(page_title="InsureQuery", page_icon="📄", layout="wide")
